@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <mask id="crack">
+      <rect width="64" height="64" fill="#fff"/>
+      <polyline points="2,62 27,37 21,31 62,2" fill="none" stroke="#000" stroke-width="3.2" stroke-linejoin="miter" stroke-linecap="square"/>
+    </mask>
+  </defs>
+  <g fill="#fff" mask="url(#crack)">
+    <path d="M11 12h23v8H20v7h12v8H20v17h-9z"/>
+    <path d="M37 12h9v32h12v8H37z"/>
+  </g>
+</svg>
